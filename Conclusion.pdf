@@ -1,0 +1,4 @@
+Ce système modélisé répond aux besoins de base d’une bibliothèque : gestion des livres,
+ des membres, des emprunts et retours, avec des diagrammes clairs pour guider le développement futur.
+Les principes d’encapsulation, de responsabilité unique et d’association entre objets sont respectés,
+ assurant une conception modulable et maintenable.
